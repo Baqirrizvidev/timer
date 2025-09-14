@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="app">
+        <div class="timer-container">
+            <div class="timer-display-wrapper">
+                <svg class="progress-ring" width="220" height="220">
+                    <circle class="progress-ring__track" stroke-width="8" fill="transparent" r="100" cx="110" cy="110"/>
+                    <circle class="progress-ring__indicator" stroke-width="8" fill="transparent" r="100" cx="110" cy="110"/>
+                </svg>
+                <h1 id="timer-display">25:00</h1>
+            </div>
+            <div class="timer-controls">
+                <button class="btn" id="start-pause-btn">START</button>
+                <button class="btn btn-secondary" id="reset-btn">RESET</button>
+            </div>
+             <div class="time-presets">
+                <button class="btn time-btn active" data-time="25">25 Min</button>
+                <button class="btn time-btn" data-time="15">15 Min</button>
+                <button class="btn time-btn" data-time="5">5 Min</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
